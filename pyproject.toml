@@ -1,0 +1,28 @@
+[project]
+name = "fliphtml5-download"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "playwright>=1.66.1",
+]
+
+[tool.ruff]
+line-length = 100
+indent-width = 4
+
+target-version = "py313"
+
+[tool.ruff.lint]
+select = [
+    "E",    # pycodestyle
+    "F",    # Pyflakes
+    "I",    # isort
+    "B",    # flake8-bugbear
+    "UP",   # pyupgrade
+]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "single"
